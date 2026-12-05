@@ -150,7 +150,7 @@ export default function Hero() {
             {/* Image */}
 
             <Image
-              src="/Screenshot 2026-11-11 195645.png"
+              src="/WhatsApp%20Image%202026-12-05%20at%2011.02.55%20AM.jpeg"
               alt="Vikas N M"
               width={380}
               height={380}
