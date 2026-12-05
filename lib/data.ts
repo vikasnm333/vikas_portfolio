@@ -1,11 +1,11 @@
 export {
   profile,
-  site,
   skills,
-  skillGroups,
   education,
   projects,
   achievements,
   timeline,
-  certification,
+  certifications,
+  languages,
+  interests,
 } from "../data";

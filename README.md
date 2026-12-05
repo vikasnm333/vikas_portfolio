@@ -6,7 +6,7 @@ A personal portfolio website built using Next.js, React, and TypeScript.
 
 First, install the dependencies:
 
-```bash
+```bashgit add README.md
 npm install
 ```
 
